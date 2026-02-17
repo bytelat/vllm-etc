@@ -1,0 +1,5 @@
+/data/users/sagiv/git/etc/zmq/c++/build/CMakeFiles/rebuild_cache.dir
+/data/users/sagiv/git/etc/zmq/c++/build/CMakeFiles/edit_cache.dir
+/data/users/sagiv/git/etc/zmq/c++/build/src/CMakeFiles/rebuild_cache.dir
+/data/users/sagiv/git/etc/zmq/c++/build/src/CMakeFiles/edit_cache.dir
+/data/users/sagiv/git/etc/zmq/c++/build/src/CMakeFiles/zmq_bm.dir

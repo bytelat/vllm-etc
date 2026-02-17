@@ -1,0 +1,1 @@
+/usr/bin/c++     CMakeFiles/zmq_bm.dir/main.cpp.o  -o ../../bin/zmq_bm  -lzmq -lzmq -lpthread 
